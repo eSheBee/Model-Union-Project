@@ -1,0 +1,97 @@
+{
+  "title": "Model Union Project",
+  "title2": "Survey Report",
+  "subtitle": "A report on the life of the population of Tilagaon Union Parishad in Bangladesh, regarding health, socioeconomic conditions, institutions, tax revenue, and citizens’ expectations from local government.",
+  "paragraph01": "Model Union Project surveyed inhabitants of the Tilagaon Union in Bangladesh. This page reports on the main characteristics of the population and highlights where tax money could best be deployed, split into 6 categories.",
+
+  "about": "About eSheBee",
+
+  "measure01": "Families Surveyed",
+  "measure02": "Villages",
+  "measure03": "Family Size Average",
+
+
+  "mapDescription": "Model Union Project surveyed households from 44 villages of the Tilagaon area represented on the right.\n        The area is split into <strong>9 wards</strong>, represented as a cartogram in the following report.",
+  "mapNumber01": "<strong>Area:</strong> 18 square kilometres",
+  "mapNumber02": "<strong>Total population:</strong> 39,900",
+
+  "villageMapDescription": "This is a map of Tilagaon Union. Each dot represents a village.",
+  "wardMapDescription": "This is a map of Tilagaon Union. Each dot represents a village.",
+
+  "economicTitle": "Household Economic Description",
+  "economicDescription": "Captures household size, sources of income, and socioeconomic status of households.\nThis helps policymakers and NGOs identify economic disparities, design income-generation programs, and plan rural development initiatives based on real-time local data.\n",
+  "nbFamilyPlotTitle": "Number of family members per household",
+  "nbFamilyPlotX": "What is the number of family members?",
+  "incomeSourcePlotTitle": "Household income sources",
+  "incomePlotX": "Income Source",
+  "ecoStatusPlotTitle": "Household economic status",
+  "ecoStatusX": "What is the economic status of the family?",
+
+  "domainsText": "Participants answered questions related to the following 5 domains.",
+  "Health": "Health",
+  "Sanitation": "Water and Sanitation",
+  "Skills Training": "Skills Training",
+  "Infrastructure": "Infrastructures",
+  "Social Services": "Social Services",
+
+  "healthText": "The Health domain represents access to <strong>healthcare services</strong>; the availability of\n                community hospitals, maternal health, and child immunization; common disease prevalence; and prevalence\n                of disability within families. This data helps <strong>health departments and NGOs develop targeted\n                interventions, allocate health resources effectively, and improve overall community well-being</strong>.\n                This pilot project includes data for disease and disability prevalence only.\n                Disability Data identifies individuals with disabilities, the type and severity of impairments, and\n                access to support services. This data helps Union Councils and development partners <strong>design\n                inclusive programs, ensure accessibility, and address the specific needs of persons with\n                disabilities.</strong> To verify the beneficiaries of social safety net allowances, the department of\n                Social Services also can utilize this data.",
+  "skillsText": "The Skills Training domain captures <strong>the aspirations of young unemployed individuals</strong> and\n                categorizes them according to the 16 priority sectors defined by the National Skills Development\n                Authority (NSDA).\n                This helps NSDA, Skills Training Providers (STPs), and development partners identify suitable candidates\n                for sector-specific training programs, align training offerings with actual community demand, and\n                <strong>bridge the existing mismatch between training supply and trainee aspirations.</strong>",
+  "sanitationText": "The Water and Sanitation domain includes data on access to <strong>clean drinking water, handwashing facilities, sanitary toilets, drainage, and solid waste disposal systems.</strong> This data helps public health agencies and NGOs promote hygiene, prevent disease outbreaks, and improve rural sanitation infrastructure.\n",
+  "infraText": "",
+  "socialText": "",
+
+  "surveyReport": "Survey Report",
+  "householdExpectation": "Households Expectations",
+
+  "kidney": "Kidney Cirrhosis",
+  "kidneyLeg": "Number of households who reported a kidney cirrhosis.",
+  "liver": "Liver Cirrhosis",
+  "liverLeg": "Number of households who reported a liver cirrhosis.",
+  "cancer": "Cancer",
+  "cancerLeg": "Number of households who reported a cancer.",
+  "disabilities": "Disabilities",
+  "disabilitiesLeg": "Households reporting members with disabilities.",
+  "HS": "Health Services",
+  "HSLeg": "Households requesting for health services",
+
+  "training": "What are the training expectation of young people?",
+  "unemployed": "Unemployement",
+  "unemployedLeg": "Households that reported unemployement in the family.",
+
+  "toilet": "Toilets in the environment",
+  "toiletLeg": "Households with toilets in the environment",
+
+  "tubewells": "Tubewells",
+  "tubewellsLeg": "Households with their own tubewells",
+
+  "closet": "Closets",
+  "closetLeg": "Households with their own toilets",
+
+  "tubewellsReq": "Tubewells Requests",
+  "tubewellsReqLeg": "Households requesting for tubewells",
+
+  "toiletsReq": "Toilets Requests",
+  "toiletsReqLeg": "Households requesting for toilets",
+
+  "smartphones": "Smartphone ans internet usage",
+  "smartphonesLeg": "Households with members using smartphones and internet",
+  "roads": "Roads",
+  "roadsLeg": "Households requesting for roads",
+
+  "social": "Social Security Program",
+  "socialLeg": "Households with beneficiaries of the program",
+
+  "help": "General Help",
+  "helpLeg": "Households requesting for general help",
+  "safetyNet": "Social Safety Net",
+  "safetyNetLeg": "Households requesting a better social safety net",
+
+  "taxMapTitle": "Tax Collected per Ward",
+  "tax1": "Total Due Tax",
+  "tax1Leg": "Sum of the total tax paid per ward",
+  "tax2": "Tax Collected by volunteers",
+  "tax2Leg": "Sum of the tax collected by volunteers per ward",
+
+  "nbofFamilies": "Number of families",
+  "expectationText": "Despite the tax paid, people of Tilagaon have many more expectations from the governement.\n            Model Union Project volunteers asked them what were their main expectation, that the volunteers categorized\n            in the following categories.\n            The main demands are a better <strong>social safety net</strong>, <strong>more tubewells</strong>, and\n            <strong>better housing</strong>."
+}

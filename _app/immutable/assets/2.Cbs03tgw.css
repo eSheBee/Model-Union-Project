@@ -1,0 +1,134 @@
+h2.svelte-8ak1t5 {
+    max-width: 360px;
+    margin-top: 0
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+    row-gap: 8px;
+    margin-right: 0;
+    margin-left: 0;
+    justify-content: space-around;
+    font-size: 17pt
+}
+
+#section-intro.svelte-gptq6j {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: first
+}
+
+#title-div.svelte-gptq6j {
+    width: 50%
+}
+
+h1.svelte-gptq6j {
+    font-size: 38pt;
+    margin-top: 0
+}
+
+section.svelte-gptq6j {
+    padding: 2% 100px
+}
+
+#numbers-section.svelte-gptq6j {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 2%;
+    padding-bottom: 2%
+}
+
+.overview-numbers.svelte-gptq6j {
+    font-weight: 700;
+    font-size: 21pt
+}
+
+#domains-grid.svelte-gptq6j {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-column-gap: 10rem;
+    grid-row-gap: 1rem;
+    align-items: center
+}
+
+#domains-grid.svelte-gptq6j>div:where(.svelte-gptq6j) {
+    display: flex;
+    align-items: center
+}
+
+#domains-grid.svelte-gptq6j img:where(.svelte-gptq6j) {
+    width: 3rem;
+    margin-right: 1rem
+}
+
+#eco-charts-section.svelte-gptq6j {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: flex-end
+}
+
+.eco-cell.svelte-gptq6j {
+    display: flex;
+    flex-direction: column
+}
+
+section.svelte-gptq6j:nth-child(odd) {
+    background-color: #f5f7ff
+}
+
+.header-icon.svelte-gptq6j {
+    margin-right: 1rem
+}
+
+.maps-block.svelte-gptq6j {
+    display: flex;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: end
+}
+
+#map-section.svelte-gptq6j,
+.row-group.svelte-gptq6j {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between
+}
+
+.plot {
+    background: #f3f3fe;
+    padding: 1.5rem;
+    border: 1px solid #939393;
+    border-radius: 12px
+}
+
+#map-description.svelte-gptq6j {
+    width: 30%
+}
+
+h3.svelte-gptq6j {
+    text-decoration: underline
+}
+
+a.svelte-gptq6j {
+    color: #000
+}
+
+.domain-description.svelte-gptq6j {
+    border-left: 2px solid grey;
+    border-radius: 2px;
+    padding-left: .8rem
+}
+
+#menu.svelte-gptq6j {
+    text-align: right;
+    font-size: 14pt
+}
